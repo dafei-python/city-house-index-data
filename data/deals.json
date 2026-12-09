@@ -38,6 +38,33 @@
    "details": []
   },
   {
+   "city": "青岛",
+   "status": "accessible_api",
+   "portal": "青岛住房网信息发布系统（市不动产登记中心）",
+   "url": "https://zhufang.qingdao.gov.cn:8081/getTradeInfo?tradeType=new",
+   "note": "官方 AJAX 接口返回 JSON，当日口径；忽略日期参数，无历史回补。",
+   "granularity": "day",
+   "period": "day",
+   "period_start": "2026-12-09",
+   "period_end": "2026-12-09",
+   "fetched_at": "2026-12-09",
+   "rows": [
+    {
+     "label": "新房（全市）",
+     "date": "2026-12-09",
+     "count": 156,
+     "area": 22072.0
+    },
+    {
+     "label": "其中住宅",
+     "date": "2026-12-09",
+     "count": 101,
+     "area": 13178.89
+    }
+   ],
+   "details": []
+  },
+  {
    "city": "苏州",
    "status": "accessible_static",
    "portal": "苏州市商品房销售网上管理系统",
@@ -52,41 +79,14 @@
     {
      "label": "市区合计",
      "date": "2026/12/9",
-     "count": 1,
-     "area": 91.0
+     "count": 70,
+     "area": 7432.19
     },
     {
      "label": "其中住宅",
      "date": "2026/12/9",
-     "count": 1,
-     "area": 91.0
-    }
-   ],
-   "details": []
-  },
-  {
-   "city": "青岛",
-   "status": "accessible_api",
-   "portal": "青岛住房网信息发布系统（市不动产登记中心）",
-   "url": "https://zhufang.qingdao.gov.cn:8081/getTradeInfo?tradeType=new",
-   "note": "官方 AJAX 接口返回 JSON，当日口径；忽略日期参数，无历史回补。",
-   "granularity": "day",
-   "period": "day",
-   "period_start": "2026-12-08",
-   "period_end": "2026-12-08",
-   "fetched_at": "2026-12-08",
-   "rows": [
-    {
-     "label": "新房（全市）",
-     "date": "2026-12-08",
-     "count": 194,
-     "area": 23001.0
-    },
-    {
-     "label": "其中住宅",
-     "date": "2026-12-08",
-     "count": 174,
-     "area": 20975.45
+     "count": 49,
+     "area": 7087.62
     }
    ],
    "details": []
@@ -99,21 +99,21 @@
    "note": "官方每日新建商品房签约接口，按区分行；住宅为主，另含商业/办公/车位。",
    "granularity": "day",
    "period": "day",
-   "period_start": "2026/12/7",
-   "period_end": "2026/12/7",
-   "fetched_at": "2026-12-08",
+   "period_start": "2026/12/8",
+   "period_end": "2026/12/8",
+   "fetched_at": "2026-12-09",
    "rows": [
     {
      "label": "住宅签约",
-     "date": "2026/12/7",
-     "count": 90,
-     "area": 11503.49
+     "date": "2026/12/8",
+     "count": 128,
+     "area": 15126.63
     },
     {
      "label": "住宅+商业+办公+车位",
-     "date": "2026/12/7",
-     "count": 260,
-     "area": 16990.57
+     "date": "2026/12/8",
+     "count": 289,
+     "area": 22575.36
     }
    ],
    "details": []
@@ -133,8 +133,8 @@
     {
      "label": "新房合计（当日）",
      "date": "2026-12-09",
-     "count": 0,
-     "area": 0.0
+     "count": 87,
+     "area": 12136.86
     }
    ],
    "details": []
@@ -152,9 +152,9 @@
    "fetched_at": "2026-12-09",
    "rows": [
     {
-     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 7.52 万㎡",
+     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 8.88 万㎡",
      "date": "2026-12-09",
-     "count": 0,
+     "count": 207,
      "area": null
     }
    ],
