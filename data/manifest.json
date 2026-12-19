@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "data_version": 20261219082945,
+  "data_version": 20261219104743,
   "latest_month": "2026-11",
   "deals_latest": "2026-12-19",
   "source": "国家统计局 70 个大中城市商品住宅销售价格变动情况",
@@ -79,8 +79,8 @@
     },
     {
       "file": "deals.json",
-      "sha256": "4bfbedb8d6325d6784bc5130f06fc38d2b2712cc18e376e46d04fa82be496658",
-      "size": 7548
+      "sha256": "e1bfd017c77bf275c899479bda907b9c154cd07476ca8c6a8c044c91d66a206c",
+      "size": 7552
     },
     {
       "file": "index_70cities_2025-08.json",
@@ -173,9 +173,9 @@
       "size": 25917
     }
   ],
-  "last_index_run_at": "2026-12-19T08:29:45Z",
-  "last_index_result": "not_in_window",
-  "generated_at": "2026-12-19T08:29:45Z",
-  "last_run_at": "2026-12-19T08:29:45Z",
-  "last_run_kind": "index"
+  "last_deals_run_at": "2026-12-19T10:47:43Z",
+  "last_deals_result": "changed",
+  "generated_at": "2026-12-19T10:47:43Z",
+  "last_run_at": "2026-12-19T10:47:43Z",
+  "last_run_kind": "deals"
 }
