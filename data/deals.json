@@ -12,54 +12,27 @@
    "note": "官方「房地产数据统计」页，仅最新一日；期房+现房为新房，存量房为二手。",
    "granularity": "day",
    "period": "day",
-   "period_start": "2026/12/19",
-   "period_end": "2026/12/19",
-   "fetched_at": "2026-12-20",
-   "rows": [
-    {
-     "label": "期房",
-     "date": "2026/12/19",
-     "count": 93,
-     "area": 6998.0
-    },
-    {
-     "label": "现房",
-     "date": "2026/12/19",
-     "count": 140,
-     "area": 4315.0
-    },
-    {
-     "label": "存量房",
-     "date": "2026/12/19",
-     "count": 215,
-     "area": 18718.0
-    }
-   ],
-   "details": []
-  },
-  {
-   "city": "青岛",
-   "status": "accessible_api",
-   "portal": "青岛住房网信息发布系统（市不动产登记中心）",
-   "url": "https://zhufang.qingdao.gov.cn:8081/getTradeInfo?tradeType=new",
-   "note": "官方 AJAX 接口返回 JSON，当日口径；忽略日期参数，无历史回补。",
-   "granularity": "day",
-   "period": "day",
-   "period_start": "2026-12-21",
-   "period_end": "2026-12-21",
+   "period_start": "2026/12/20",
+   "period_end": "2026/12/20",
    "fetched_at": "2026-12-21",
    "rows": [
     {
-     "label": "新房（全市）",
-     "date": "2026-12-21",
-     "count": 50,
-     "area": 6743.0
+     "label": "期房",
+     "date": "2026/12/20",
+     "count": 98,
+     "area": 8793.0
     },
     {
-     "label": "其中住宅",
-     "date": "2026-12-21",
-     "count": 44,
-     "area": 5272.96
+     "label": "现房",
+     "date": "2026/12/20",
+     "count": 79,
+     "area": 4417.0
+    },
+    {
+     "label": "存量房",
+     "date": "2026/12/20",
+     "count": 164,
+     "area": 13809.0
     }
    ],
    "details": []
@@ -79,14 +52,14 @@
     {
      "label": "市区合计",
      "date": "2026/12/21",
-     "count": 61,
-     "area": 7467.35
+     "count": 113,
+     "area": 13760.17
     },
     {
      "label": "其中住宅",
      "date": "2026/12/21",
-     "count": 52,
-     "area": 7139.6
+     "count": 100,
+     "area": 13344.7
     }
    ],
    "details": []
@@ -119,6 +92,33 @@
    "details": []
   },
   {
+   "city": "青岛",
+   "status": "accessible_api",
+   "portal": "青岛住房网信息发布系统（市不动产登记中心）",
+   "url": "https://zhufang.qingdao.gov.cn:8081/getTradeInfo?tradeType=new",
+   "note": "官方 AJAX 接口返回 JSON，当日口径；忽略日期参数，无历史回补。",
+   "granularity": "day",
+   "period": "day",
+   "period_start": "2026-12-21",
+   "period_end": "2026-12-21",
+   "fetched_at": "2026-12-21",
+   "rows": [
+    {
+     "label": "新房（全市）",
+     "date": "2026-12-21",
+     "count": 50,
+     "area": 6743.0
+    },
+    {
+     "label": "其中住宅",
+     "date": "2026-12-21",
+     "count": 44,
+     "area": 5272.96
+    }
+   ],
+   "details": []
+  },
+  {
    "city": "杭州",
    "status": "accessible_static",
    "portal": "杭州透明售房网（数据源：市住保房管网）",
@@ -133,8 +133,8 @@
     {
      "label": "新房合计（当日）",
      "date": "2026-12-21",
-     "count": 39,
-     "area": 5205.18
+     "count": 222,
+     "area": 26424.96
     }
    ],
    "details": []
@@ -152,9 +152,9 @@
    "fetched_at": "2026-12-21",
    "rows": [
     {
-     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 22.19 万㎡",
+     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 23.33 万㎡",
      "date": "2026-12-21",
-     "count": 107,
+     "count": 241,
      "area": null
     }
    ],
