@@ -38,33 +38,6 @@
    "details": []
   },
   {
-   "city": "苏州",
-   "status": "accessible_static",
-   "portal": "苏州市商品房销售网上管理系统",
-   "url": "http://spf.szfcweb.com/szfcweb/DataSerach/XSFWINFO.aspx",
-   "note": "官方 ASPX 静态表，按区给出小计与住宅，仅当日。",
-   "granularity": "day",
-   "period": "day",
-   "period_start": "2026/12/31",
-   "period_end": "2026/12/31",
-   "fetched_at": "2026-12-31",
-   "rows": [
-    {
-     "label": "市区合计",
-     "date": "2026/12/31",
-     "count": 197,
-     "area": 24423.31
-    },
-    {
-     "label": "其中住宅",
-     "date": "2026/12/31",
-     "count": 149,
-     "area": 23267.65
-    }
-   ],
-   "details": []
-  },
-  {
    "city": "广州",
    "status": "accessible_api",
    "portal": "广州市住房和城乡建设局（阳光家缘）",
@@ -72,21 +45,21 @@
    "note": "官方每日新建商品房签约接口，按区分行；住宅为主，另含商业/办公/车位。",
    "granularity": "day",
    "period": "day",
-   "period_start": "2026/12/30",
-   "period_end": "2026/12/30",
+   "period_start": "2026/12/31",
+   "period_end": "2026/12/31",
    "fetched_at": "2026-12-31",
    "rows": [
     {
      "label": "住宅签约",
-     "date": "2026/12/30",
-     "count": 361,
-     "area": 40946.48
+     "date": "2026/12/31",
+     "count": 355,
+     "area": 40389.58
     },
     {
      "label": "住宅+商业+办公+车位",
-     "date": "2026/12/30",
-     "count": 979,
-     "area": 53190.68
+     "date": "2026/12/31",
+     "count": 1113,
+     "area": 63604.05
     }
    ],
    "details": []
@@ -119,6 +92,33 @@
    "details": []
   },
   {
+   "city": "苏州",
+   "status": "accessible_static",
+   "portal": "苏州市商品房销售网上管理系统",
+   "url": "http://spf.szfcweb.com/szfcweb/DataSerach/XSFWINFO.aspx",
+   "note": "官方 ASPX 静态表，按区给出小计与住宅，仅当日。",
+   "granularity": "day",
+   "period": "day",
+   "period_start": "2026/12/31",
+   "period_end": "2026/12/31",
+   "fetched_at": "2026-12-31",
+   "rows": [
+    {
+     "label": "市区合计",
+     "date": "2026/12/31",
+     "count": 197,
+     "area": 24423.31
+    },
+    {
+     "label": "其中住宅",
+     "date": "2026/12/31",
+     "count": 149,
+     "area": 23267.65
+    }
+   ],
+   "details": []
+  },
+  {
    "city": "杭州",
    "status": "accessible_static",
    "portal": "杭州透明售房网（数据源：市住保房管网）",
@@ -133,8 +133,8 @@
     {
      "label": "新房合计（当日）",
      "date": "2026-12-31",
-     "count": 163,
-     "area": 22885.9
+     "count": 0,
+     "area": 0.0
     }
    ],
    "details": []
@@ -152,9 +152,9 @@
    "fetched_at": "2026-12-31",
    "rows": [
     {
-     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 41 万㎡",
+     "label": "今日成交（含住宅/非住宅），本月（12 月 1 日–今日）成交面积 41.02 万㎡",
      "date": "2026-12-31",
-     "count": 238,
+     "count": 240,
      "area": null
     }
    ],
